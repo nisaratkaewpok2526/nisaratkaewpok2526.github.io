@@ -9,7 +9,7 @@
 ## 🎓Education
 * Computer Science, Kasetsart University, Sriracha Campus
 
-## Hobbies
+## 🍓Hobbies
 * 🎧ฟังเพลง
 * 📖อ่านนิยาย
 
@@ -17,5 +17,5 @@
 * เรียนให้จบ
 * 💼หางานให้ได้
 
-## Contact
+## 💌Contact
 * Email: nisaratkaewpok2004@gmail.com
