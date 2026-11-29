@@ -8,7 +8,7 @@
 
 - A form of risk assessment that models aspects of the attack and defense sides of a logical entity, such as a piece of data, an application, a host, a system, or an environment.
 
-## คำแปลด้วย GenAI (อย่างน้อย 2 เครื่องมือ)
+## คำแปลด้วย GenAI 
 
 ### Gemini
 
