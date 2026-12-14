@@ -1,5 +1,5 @@
 # Security Controls in Daily Life
-**Githubpage:** Naramon Silakul
+**Githubpage:** Nisarat kaewpok
 
 ---
 
@@ -7,7 +7,7 @@
 * [1. Naramon Silakul ↗](https://minniemy1234.github.io/firewall)
 * [2. Nisarat Kaewpok ↗](https://nisaratkaewpok.github.io/firewall)
 
-![ภาพประกอบ Firewall](images/memder.jpg)
+![ภาพประกอบ สมาชิก](images/memder.jpg)
 ---
 
 **📑 สลับดูหัวข้อ:** **1. Firewall (หน้าปัจจุบัน)** | [2. CCTV & Surveillance Cameras →](cctv.md)
