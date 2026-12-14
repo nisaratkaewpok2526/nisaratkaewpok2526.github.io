@@ -1,5 +1,5 @@
 # Security Controls in Daily Life
-**Githubpage:** Naramon Silakul
+**Githubpage:** Nisarat Kaewpok
 
 ---
 
@@ -7,7 +7,7 @@
 * [1. Naramon Silakul ↗](https://minniemy1234.github.io/cctv)
 * [2. Nisarat Kaewpok ↗](https://nisaratkaewpok.github.io/cctv)
   
-![ภาพประกอบ CCTV](images/member.jpg)
+![ภาพประกอบ สมาชิก](images/member.jpg)
 ---
 
 **📑 สลับดูหัวข้อ:** [← 1. Firewall](firewall.md) | **2. CCTV & Surveillance Cameras (หน้าปัจจุบัน)**
@@ -16,7 +16,7 @@
 
 ## 2. CCTV & Surveillance Cameras (กล้องวงจรปิดและระบบเฝ้าระวัง)
 
-![ภาพประกอบ CCTV](images/cctv.jpg)
+![ภาพประกอบ CCTV](images/cctv.png)
 
 * **สถานที่พบเห็น:** 
   หน้าประตูทางเข้าหอพัก, ร้านสะดวกซื้อ, ธนาคาร, ลานจอดรถ, และห้องเซิร์ฟเวอร์ (Server Room)
