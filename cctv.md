@@ -5,7 +5,7 @@
 
 ### 👥สมาชิกกลุ่ม (คลิกที่ชื่อเพื่อดูหน้า GitHub Page ของแต่ละคน)
 * [1. Naramon Silakul ↗](https://minniemy1234.github.io/cctv)
-* [2. Nisarat Kaewpok ↗](https://nisaratkaewpok.github.io/cctv)
+* [2. Nisarat Kaewpok ↗](https://nisaratkaewpok2526.github.io/cctv)
   
 ![ภาพประกอบ สมาชิก](images/member.jpg)
 ---
