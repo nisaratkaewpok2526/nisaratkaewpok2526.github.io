@@ -1,3 +1,3 @@
 Nisarat Kaewpok
 ## Integruty Checking in Lunux
-![intergrity](images/intergrity checking_Nisarat.png)
+![intergrity](images/intergrity%20checking_Nisarat.png)
