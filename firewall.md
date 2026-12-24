@@ -7,7 +7,7 @@
 * [1. Naramon Silakul ↗](https://minniemy1234.github.io/firewall)
 * [2. Nisarat Kaewpok ↗](https://nisaratkaewpok2526.github.io/firewall)
 
-![ภาพประกอบ สมาชิก](images/memder.jpg)
+![ภาพประกอบ สมาชิก](images/รูปcontrol.jpg)
 ---
 
 **📑 สลับดูหัวข้อ:** **1. Firewall (หน้าปัจจุบัน)** | [2. CCTV & Surveillance Cameras →](cctv.md)
