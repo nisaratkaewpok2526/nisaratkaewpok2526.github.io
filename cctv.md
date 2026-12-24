@@ -7,7 +7,7 @@
 * [1. Naramon Silakul ↗](https://minniemy1234.github.io/cctv)
 * [2. Nisarat Kaewpok ↗](https://nisaratkaewpok2526.github.io/cctv)
   
-![ภาพประกอบ สมาชิก](images/member.jpg)
+![ภาพประกอบ สมาชิก](images/รูปcontrol.jpg)
 ---
 
 **📑 สลับดูหัวข้อ:** [← 1. Firewall](firewall.md) | **2. CCTV & Surveillance Cameras (หน้าปัจจุบัน)**
